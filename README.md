@@ -14,3 +14,5 @@ I've built a chat backend with Node.js, Express, and Socket.IO.
 2.  **Install**: `npm install`
 3.  **Run**: `npm run dev`
 
+For Testing  - 
+- Could try to spin up a docker image of redis and mongo and do portmapping (or else need to setup these locally and run them)
